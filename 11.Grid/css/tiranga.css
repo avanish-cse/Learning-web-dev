@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000000;
+}
+h1,p {
+text-align: center;
+margin-top: 25px;
+position: absolute;
+top: 30px;
+left: 440px;
+size: 2rem;
+
+}
+
+p {
+    top: 65px;
+    color: #1bc3e1;
+}
+
+.tiranga {
+ 
+    width: 720px;
+    height: 480px; 
+    display: grid;
+    border: 1px solid #000000;
+   align-self: center;
+   justify-self: center;
+
+   position: relative;
+
+}
+
+.saffron {
+    background-color: #ff9933;
+}
+.white {
+    background-color: #ffffff;
+}
+
+.tiranga img {
+    display: flex;
+    width: 125px;
+    position: absolute;
+    bottom: 179px;
+    right: 305px;
+
+}
+
+.tiranga img:hover {
+    transition: 2s ease-in-out;
+    width: 128px;
+    rotate:360deg ;
+    cursor: none;
+}
+.green {
+    background-color: #008000;
+}

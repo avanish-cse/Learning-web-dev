@@ -1,0 +1,31 @@
+* {
+    padding: 0px;
+    margin: 0px;
+
+}
+
+header {
+    text-align: center;
+    margin: 5px;
+}
+
+#first {
+    border: 20px solid red;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    align-content: center;
+    padding: 20px;
+    margin: 20px;
+}
+
+#second {
+    box-sizing: border-box;
+    border: 20px solid red;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    align-content: center;
+    margin: 20px;
+    padding: 20px;
+}

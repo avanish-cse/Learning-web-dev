@@ -1,0 +1,65 @@
+@import url(https://fontawesome.com/icons/circle-half-stroke?f=classic&s=solid);
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-text-color:#222;
+    --secondary-text-color: #444;
+    --card-background-color: #fff;
+    --background-color: #eee;
+    --default-margin:30px;
+
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif ;
+
+}
+
+.dark-mode-btn {
+    position: absolute;
+    top: 20px;
+    right: 5vw;
+   
+
+}
+
+.dark {
+    --primary-text-color:#fff;
+    --secondary-text-color: #ddd;
+    --card-background-color: #444;
+    --background-color: #222;
+}
+
+.container {
+    min-height: 100vh;
+    padding: 40px;
+    background-color: var(--background-color);
+}
+
+.container h1 {
+    text-align: center;
+    color: var(--primary-text-color)
+}
+
+.card {
+    margin: 30px;
+    background-color: var(--card-background-color);
+    padding: 30px;
+    border-radius: var(--default-margin);
+}
+
+.card h2 {
+margin-bottom: 20px;
+color:var(--primary-text-color)
+}
+
+.card p{
+    color: var(--secondary-text-color);
+}
+
+

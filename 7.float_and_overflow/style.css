@@ -1,0 +1,43 @@
+.container {
+    border: solid 1px blueviolet;
+}
+
+.overflow {
+    width: 400px;
+    height: 150px;
+    border: dotted 2px red;
+    /* overflow: visible; */
+    /* overflow: hidden; */
+    /* overflow: scroll; */
+    overflow: auto;
+}
+
+.image1 {
+    float: right;
+    margin-left: 5px;
+}
+
+.block1 {
+    overflow: auto;
+    border: dashed 1px brown;
+}
+
+.image2 {
+    float: right;
+    margin-left: 5px;
+
+}
+#image4{
+    float: right;
+}
+#image5{
+    float: left
+}
+/* #c1{
+    clear: left;
+} */
+
+#c2{
+    clear: left;
+    
+}

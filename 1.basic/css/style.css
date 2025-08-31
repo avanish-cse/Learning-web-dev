@@ -1,0 +1,42 @@
+header{
+    background-color: darkolivegreen;
+    text-align: center;
+    color: aliceblue;
+    padding: 5px;
+    margin: 1%;
+}
+
+#class{
+background-color: grey;
+color: white; /*It won't work*/
+padding: 5%;
+margin: 1%;
+border-radius: 10px;
+text-align: center;
+
+}
+
+.card{
+background-color: rgba(255, 196, 0, 0.81);
+padding: 5%;
+margin: 5%;
+border-radius: 20px;
+color: black;
+}
+#button{
+    border-color: blue;
+    background-color: rgb(255, 34, 0);
+    
+}
+
+#second{
+border-color: black; 
+    border: 5px dashed; 
+    width: 20vw; 
+}
+
+#artclesecond{
+    border-color: rgb(255, 22, 22); 
+    border: 5px dashed;
+    width: 50vw; 
+}
